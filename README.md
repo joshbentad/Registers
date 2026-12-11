@@ -155,7 +155,8 @@ The testbench should verify that the accumulator can:
 - Reset the stored value to zero.
 - Handle 4-bit arithmetic overflow.
 
-*Insert accumulator simulation waveform here.*
+<img width="316" height="179" alt="image" src="https://github.com/user-attachments/assets/383a8f5a-f694-4998-8b5e-587fe0bc7538" />
+
 
 ---
 
